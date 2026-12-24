@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Cabinet dentaire du Pont de l’Arc;;;;
+FN:Cabinet dentaire du Pont de l’Arc
+ORG:Cabinet dentaire du Pont de l’Arc
+TEL;TYPE=WORK,VOICE:+33442693829
+EMAIL;TYPE=WORK:cabinetdentairepontdelarc@gmail.com
+ADR;TYPE=WORK:;;45 rue Pascal Fieschi;Aix-en-Provence;;13090;France
+URL:https://www.cabinetdentairepontdelarc.fr/
+END:VCARD

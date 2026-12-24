@@ -1,0 +1,33 @@
+<section id="retrouver" class="section access" aria-labelledby="titre-acces">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Nous retrouver</p>
+      <h2 id="titre-acces">Accès <em>et stationnement</em></h2>
+      <address>45 rue Pascal Fieschi<br>13090 Aix-en-Provence</address>
+      <p>Le cabinet est accessible de plain-pied. Des places de stationnement gratuites se trouvent devant l’entrée.</p>
+      <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=45%20rue%20Pascal%20Fieschi%2C%2013090%20Aix-en-Provence%2C%20France" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#i-directions"/></svg> Itinéraire sur Google Maps
+      </a>
+      <details class="parking">
+        <summary>Où se garer à proximité ? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <ul class="features">
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.5103656%2C5.4409125" target="_blank" rel="noopener noreferrer">Devant l’opticien, 124 avenue Fortuné Ferrini</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.5095141%2C5.4386997" target="_blank" rel="noopener noreferrer">Parkings de la mairie, 75 route des Milles</a> (un gratuit et un payant)</li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.5104053%2C5.4431628" target="_blank" rel="noopener noreferrer">Parking de covoiturage du CREPS, chemin de la Plaine des Dés</a></li>
+        </ul>
+      </details>
+    </div>
+    <div class="maps">
+      <a class="plan" href="image/plan-stationnement.jpg" aria-label="Agrandir le plan de stationnement">
+        <img width="1237" height="920" loading="lazy" src="image/plan-stationnement.jpg" alt="Plan du quartier avec les parkings à proximité du cabinet">
+        <span class="round"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+      </a>
+      <div id="map" aria-label="Carte interactive du quartier" hidden></div>
+      <button type="button" class="text-link map-toggle" aria-controls="map" aria-expanded="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+        <span>Afficher la carte interactive</span>
+      </button>
+      <p class="map-status" role="status"></p>
+    </div>
+  </div>
+</section>

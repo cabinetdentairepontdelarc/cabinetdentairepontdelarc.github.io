@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 270" fill="none" stroke="#b4815f" stroke-linecap="round" stroke-linejoin="round" opacity=".66">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0C6-29 26-35 61-48 53-32 43-7 0 0Z" fill="#eedac2" fill-opacity=".29"/>
+      <path d="M1-1Q33-20 54-41M7-5Q28-23 42-30" stroke-width=".7"/>
+    </g>
+    <g id="fruit">
+      <path d="M0 0C-9-3-7-15-2-22 4-31 13-27 13-18 13-10 7 0 0 0Z"/>
+      <path d="M0-3Q-7-8 1-21M3-4Q-4-7 1-17M5-5Q1-7 3-13" stroke-width=".7"/>
+    </g>
+  </defs>
+  <path stroke-width="1.5" d="M32 270C83 229 108 202 142 154Q175 110 203 32"/>
+  <path d="M47 257Q111 206 148 147M96 212Q169 187 239 122M141 155Q164 113 164 62M172 99Q190 75 225 65M112 192Q134 158 115 106M70 237Q137 204 206 209M155 180Q183 153 192 127M191 154Q228 140 260 153"/>
+  <use href="#leaf" transform="translate(201 38) rotate(-17) scale(.51 .57)"/>
+  <use href="#leaf" transform="translate(194 58) rotate(-66) scale(.65 .75)"/>
+  <use href="#leaf" transform="translate(205 73) rotate(12) scale(.91 .84)"/>
+  <use href="#leaf" transform="translate(164 75) rotate(-57) scale(.83 .8)"/>
+  <use href="#leaf" transform="translate(159 105) rotate(-81) scale(.85 .74)"/>
+  <use href="#leaf" transform="translate(152 136) rotate(4) scale(.82 .8)"/>
+  <use href="#leaf" transform="translate(119 121) rotate(-69) scale(.94 .86)"/>
+  <use href="#leaf" transform="translate(118 177) rotate(-91) scale(1.05 1.03)"/>
+  <use href="#leaf" transform="translate(81 228) rotate(-98) scale(1.12 1)"/>
+  <use href="#leaf" transform="translate(185 144) rotate(-20) scale(.77 .67)"/>
+  <use href="#leaf" transform="translate(219 139) rotate(8) scale(1.05 .79)"/>
+  <use href="#leaf" transform="translate(230 147) rotate(47) scale(.83 .9)"/>
+  <use href="#leaf" transform="translate(146 185) rotate(39) scale(1.02 .95)"/>
+  <use href="#leaf" transform="translate(170 209) rotate(51) scale(1.1 .94)"/>
+  <use href="#leaf" transform="translate(129 216) rotate(75) scale(.98 .83)"/>
+  <path d="M121 167Q110 156 97 158M163 184Q172 169 184 169M162 184Q177 187 187 176M159 120Q179 103 181 94"/>
+  <use href="#fruit" transform="translate(99 159) rotate(-90)"/>
+  <use href="#fruit" transform="translate(183 169) rotate(67) scale(.94)"/>
+  <use href="#fruit" transform="translate(184 178) rotate(95) scale(.87)"/>
+  <use href="#fruit" transform="translate(179 95) rotate(37) scale(.85)"/>
+</svg>

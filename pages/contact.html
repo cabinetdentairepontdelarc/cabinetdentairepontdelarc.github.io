@@ -1,0 +1,40 @@
+<footer id="contact" aria-labelledby="titre-contact">
+  <div class="wrap">
+    <div class="footer-head">
+      <h2 id="titre-contact">Nous <em>contacter</em></h2>
+      <a class="button" href="https://www.doctolib.fr/dentiste/aix-en-provence/victoir-rochet" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg> Prendre rendez-vous
+      </a>
+    </div>
+    <div class="contact-list">
+      <a href="tel:+33442693829"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>04 42 69 38 29</a>
+      <a href="mailto:cabinetdentairepontdelarc@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>cabinetdentairepontdelarc<wbr>@gmail.com</span></a>
+      <a href="https://www.instagram.com/cabinetdentaire_pontdelarc/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a>
+      <button class="save-contact" type="button" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true"><use href="#i-contact"/></svg>Ajouter aux contacts
+      </button>
+    </div>
+    <div class="footer-end">
+      <small>© Cabinet dentaire du Pont de l’Arc</small>
+      <button type="button" class="privacy" hidden>Mesure d’audience</button>
+      <a href="#entrance">Haut de page <svg class="icon up" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <dialog id="contact-card" class="modal" aria-labelledby="titre-fiche">
+      <form method="dialog">
+        <button class="round close" aria-label="Fermer" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </form>
+      <h3 id="titre-fiche">Ajouter aux contacts</h3>
+      <p>Scannez ce code avec votre téléphone ou téléchargez la fiche du cabinet.</p>
+      <img src="image/contact.svg" alt="Code QR contenant les coordonnées du cabinet" width="300" height="300" loading="lazy">
+      <a class="button" href="static/cabinet.vcf" download="cabinet.vcf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Télécharger la fiche</a>
+    </dialog>
+    <dialog id="preferences" class="modal" aria-labelledby="titre-preferences">
+      <h3 id="titre-preferences">Mesure d’audience</h3>
+      <p>Autorisez-vous l’utilisation de Google Analytics pour mesurer la fréquentation du site ? Ce service utilise des cookies. Vous pouvez modifier votre choix à tout moment en bas de page.</p>
+      <form method="dialog" class="actions">
+        <button class="button outline" value="no">Refuser</button>
+        <button class="button" value="yes">Accepter</button>
+      </form>
+    </dialog>
+  </div>
+</footer>
