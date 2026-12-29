@@ -25,7 +25,7 @@ async function loadLeaflet() {
 
 function initializeMap(container, onFailure) {
   const markers = [
-    [43.509437, 5.440008, 'Cabinet dentaire · 45 rue Pascal Fieschi'],
+    [43.509451, 5.439909, 'Cabinet dentaire · 45 rue Pascal Fieschi'],
     [43.5103656, 5.4409125, 'Parking · avenue Fortuné Ferrini'],
     [43.5095141, 5.4386997, 'Parking · route des Milles'],
     [43.5104053, 5.4431628, 'Parking de covoiturage du CREPS']

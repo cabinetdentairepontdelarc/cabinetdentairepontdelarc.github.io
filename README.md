@@ -6,7 +6,9 @@ les sections sont disponibles hors ligne. Conserver les dossiers à côté du fi
 ## Modifier la page
 
 - Dans `pages/`, modifier le fichier HTML de la section concernée. Les chemins
-  des images et les liens sont relatifs à la racine du site.
+  des images et les liens sont relatifs à la racine du site. Conserver la première
+  ligne `noindex` de chaque fragment. Le script la retire lors de l’assemblage
+  pour que seule la page complète apparaisse dans les résultats de recherche.
 - Dans `index.html`, conserver les commentaires `include` et `endinclude`. Ils
   indiquent à quel endroit insérer chaque section. L’en-tête du document contient
   les métadonnées et les coordonnées destinées aux moteurs de recherche.
@@ -37,6 +39,7 @@ Par exemple, sous Windows avec une installation standard de Node, utiliser
 | `#presentation` | [Équipe](pages/equipe.html) |
 | `#services` | [Soins](pages/soins.html) |
 | `#retrouver` | [Accès et parkings](pages/acces.html) |
+| `#faq` | [Questions fréquentes](pages/faq.html) |
 | `#contact` | [Contact et préférences](pages/contact.html) |
 
 Les couleurs, les marges, les grilles, le cadrage et les animations se règlent
@@ -53,6 +56,14 @@ nécessitent une connexion. Le téléphone et l’e-mail ouvrent l’application
 Sur HTTPS, le bouton « Mesure d’audience » du pied de page permet d’activer ou
 de désactiver Google Analytics. La mesure est désactivée par défaut.
 
-Les [horaires et le lien de prise de rendez-vous](https://www.doctolib.fr/dentiste/aix-en-provence/victoir-rochet)
-proviennent de la fiche du Dr Rochet. Les horaires sont recopiés dans la section
-Accueil et ne se synchronisent pas automatiquement avec Doctolib.
+## Référencement local
+
+En cas de changement d’horaires, actualiser l’accueil, la FAQ et les données
+JSON-LD dans `index.html`. Vérifier aussi la [fiche Google Maps](https://www.google.com/maps?cid=17643943006083130496)
+et le [profil Doctolib du Dr Rochet](https://www.doctolib.fr/dentiste/aix-en-provence/victoir-rochet).
+Ces fiches ne se synchronisent pas avec le site. Les coordonnées du cabinet
+figurent dans le JSON-LD et dans `script/map.js`.
+
+Le fichier `robots.txt` indique l’adresse du plan du site `sitemap.xml`.
+Seule la page d’accueil y figure. Après publication, contrôler l’URL canonique
+dans Google Search Console et soumettre le plan du site.

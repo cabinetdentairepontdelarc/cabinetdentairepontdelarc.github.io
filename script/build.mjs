@@ -7,9 +7,13 @@ const html = readFileSync(index, 'utf8').replace(/\r\n/g, '\n');
 // A local file cannot reliably download a second file through an <a download>.
 const card = readFileSync(new URL('static/cabinet.vcf', root), 'utf8').replace(/\r?\n/g, '\r\n');
 const contact = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(card);
+// Only the stand-alone files in pages/ should be excluded from search.
+const fragmentHeader = '<meta name="robots" content="noindex">';
 const include = /^([ \t]*)<!-- include: (pages\/[\w-]+\.html) -->[\s\S]*?<!-- endinclude -->/gm;
 const result = html.replace(include, (_, indent, path) => {
-  const section = readFileSync(new URL(path, root), 'utf8').trim()
+  const source = readFileSync(new URL(path, root), 'utf8').trim();
+  if (!source.startsWith(fragmentHeader)) throw new Error('En-tête noindex manquant dans ' + path);
+  const section = source.slice(fragmentHeader.length).trim()
     .replace('href="static/cabinet.vcf"', 'href="' + contact + '"');
   const lines = section.split(/\r?\n/).map(line => line && indent + line);
   return [

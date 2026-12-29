@@ -435,8 +435,8 @@ dialog::backdrop { background: #291d17e6; }
 }
 .profile + .profile img { object-position: 12% 20%; }
 .role { margin-top: 6px; color: var(--rust); font-weight: 550; }
-.profile p a, .parking a { color: var(--rust); text-decoration: underline; text-underline-offset: .17em; }
-.profile p a:hover, .parking a:hover { color: var(--dark-rust); }
+.profile p a, .parking a, .questions a { color: var(--rust); text-decoration: underline; text-underline-offset: .17em; }
+.profile p a:hover, .parking a:hover, .questions a:hover { color: var(--dark-rust); }
 .profile p .icon { width: .9rem; height: .9rem; vertical-align: text-top; margin-left: .13em; }
 .profile .text-link { margin-top: .72rem; }
 .profile .text-link .icon { width: 17px; height: 17px; }
@@ -461,8 +461,10 @@ summary {
 summary::-webkit-details-marker { display: none; }
 summary:hover, summary .icon, details[open] summary { color: var(--rust); }
 summary .icon { transition: rotate .25s; }
-details[open] .icon:first-child { rotate: 45deg; }
+details[open] > summary .icon { rotate: 45deg; }
 details[open] { padding-bottom: 1.4rem; }
+.faq { grid-template-columns: 1fr 2fr; align-items: start; }
+.questions { border-top: 1px solid var(--rule); }
 .access .split { grid-template-columns: 1fr 1.1fr; }
 address { font-style: normal; color: var(--ink); font-weight: 600; font-size: 1.1rem; }
 .access p:not(:empty) { margin: 1.1rem 0 1.6rem; max-width: 46ch; }
